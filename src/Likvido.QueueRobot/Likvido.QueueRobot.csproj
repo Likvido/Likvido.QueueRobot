@@ -19,6 +19,6 @@
              Azure.Core < 1.59.0 re-attaches the Authorization header on cross-host redirects. -->
         <PackageReference Include="Azure.Core" Version="1.65.0" />
         <PackageReference Include="Polly.Core" Version="8.9.1" />
-        <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="11.0.0" />
+        <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="11.0.1" />
     </ItemGroup>
 </Project>
